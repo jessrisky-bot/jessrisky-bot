@@ -1,5 +1,5 @@
 # Hi, I'm Jessica 👋
-Accounting & Finance Lecturer at Pacific Adventist University and CPA PNG with a growing interest in Artificial Intelligence, Data Analytics, and Business Automation.
+Accounting & Finance Lecturer at Pacific Adventist University, CPA PNG, and lifelong learner exploring Artificial Intelligence, Data Analytics, Multi-Agent Systems, and Business Automation.
 
 ## Current Learning
 - Agentic AI
