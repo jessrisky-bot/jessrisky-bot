@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi, I'm Jessica 👋
+About Me
+Accounting & Finance Lecturer at Pacific Adventist University and CPA PNG with a growing interest in Artificial Intelligence, Data Analytics, and Business Automation.
 
-<!--
-**jessrisky-bot/jessrisky-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Current Learning
+Agentic AI
+Multi-Agent Systems
+SQL
+Data Analytics
+LangChain
+LangGraph
+Prompt Engineering
+Projects
+Aurora Hotels RAG
+Developed a Retrieval-Augmented Generation (RAG) solution to support question-answering for the Aurora Hotels knowledge base.
 
-Here are some ideas to get you started:
+AI-Powered Last-Mile Delivery Exception Handling Automation
+Designed a multi-agent AI solution to automate the detection, analysis, and resolution of last-mile delivery exceptions using LangChain and LangGraph.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Professional Interests
+Artificial Intelligence in Education
+Business Analytics
+Financial Data Analysis
+Workflow Automation
+Generative AI Applications
+Connect With Me
+LinkedIn: https://www.linkedin.com/in/jessica-torohama-15739239/
